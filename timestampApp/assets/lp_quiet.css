@@ -84,10 +84,9 @@ table.sum td:last-child{text-align:right;white-space:nowrap;padding-right:0;font
 .steps li{counter-increment:s;padding:12px 0 12px 2.4em;border-top:1px solid var(--line);line-height:1.85}
 .steps li:last-child{border-bottom:1px solid var(--line)}
 .steps li::before{content:counter(s);position:absolute;left:.2em;top:12px;width:auto;height:auto;background:none;font:600 18px/1.6 "Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif;color:var(--accent)}
-/* 行動記録(action_log)は試作でこの 2 つが当たっていなかったので、試作の見た目のまま外してある */
-body:not(.action_log) .who{margin-top:56px;font-size:14.5px;line-height:1.85}
-body:not(.action_log) .who p{margin:0 0 .7em;text-align:left}
-body:not(.action_log) .try figcaption,.cap{font-size:12.5px;color:var(--sub);line-height:1.6}
+.who{margin-top:56px;font-size:14.5px;line-height:1.85}
+.who p{margin:0 0 .7em;text-align:left}
+.try figcaption,.cap{font-size:12.5px;color:var(--sub);line-height:1.6}
 /* 一覧(jp/read/index.html) */
 .list{border:0;padding:0;margin:0 0 2em}
 .list li{padding:18px 0;border-top:1px solid var(--line)}
