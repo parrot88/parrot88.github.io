@@ -168,4 +168,34 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
 </url>
+<url>
+    <loc>https://parrot88.github.io/timestampApp/jp/read/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+</url>
+<url>
+    <loc>https://parrot88.github.io/timestampApp/jp/read/tonpuku_time.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+</url>
+<url>
+    <loc>https://parrot88.github.io/timestampApp/jp/read/work_time_excel.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+</url>
+<url>
+    <loc>https://parrot88.github.io/timestampApp/jp/read/action_log.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+</url>
+<url>
+    <loc>https://parrot88.github.io/timestampApp/jp/read/night_waking.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+</url>
 </urlset>

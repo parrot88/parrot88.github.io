@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>作業時間の記録をエクセルにまとめる方法｜開始と終了の時刻は現場でスマホに残す</title>
+<meta name="description" content="作業時間の記録が続かないのは、あとでまとめて思い出して書こうとするからです。開始と終了の時刻だけを現場でスマホに残し、月末にエクセルへ移して作業ごとの時間を出す手順を、数式つきで紹介します。">
+<link rel="canonical" href="https://parrot88.github.io/timestampApp/jp/read/work_time_excel.html">
+<link rel="apple-touch-icon" type="image/png" href="/apple-touch-icon-180x180.png">
+<link rel="icon" type="image/png" href="/icon-192x192.png">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y47ZC8XLF2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Y47ZC8XLF2');
+</script>
+<meta name="twitter:card" content="summary" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://parrot88.github.io/timestampApp/jp/read/work_time_excel.html" />
+<meta property="og:title" content="作業時間の記録をエクセルにまとめる方法" />
+<meta property="og:description" content="開始と終了の時刻だけ現場で残し、月末にエクセルで作業ごとの時間を出す手順。" />
+<meta property="og:image" content="https://parrot88.github.io/timestampApp/jp/img/icon512.png" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"作業時間の記録をエクセルにまとめる方法","inLanguage":"ja","datePublished":"2026-11-28","dateModified":"2026-11-28","author":{"@type":"Organization","name":"時間記録アプリ TimeStamp"},"mainEntityOfPage":"https://parrot88.github.io/timestampApp/jp/read/work_time_excel.html"}
+</script>
+<link rel="stylesheet" href="../../assets/lp_quiet.css">
+</head>
+<body class="work_time">
+<header class="top">
+  <div class="in">
+    <p class="crumb"><a href="../download.html">時間記録アプリ</a> / 記録のしかた</p>
+    <span class="line" aria-hidden="true"></span>
+    <h1>作業時間の記録をエクセルにまとめる方法<br>開始と終了の時刻は現場でスマホに残す</h1>
+    <p class="lead">日報や作業記録に書く時間を、夕方に思い出しながら埋めていませんか。時刻は現場で残し、計算はあとでエクセルに任せる、という分け方を紹介します。外の仕事や、机に向かわない仕事の人向けです。</p>
+    <p class="lead" style="margin-top:.8em;font-size:13.5px">エクセルの手順は、Android 版で書き出した CSV で確かめたものです(iPhone 版は確認中)。</p>
+  </div>
+</header>
+<main class="article">
+<h2>思い出して書く作業時間は、だいたい 30 分単位に丸まる</h2>
+<p>「午前は草刈り、午後は機械の整備」。一日の終わりに書く作業記録は、こういう大まかな形になりがちです。始めた時刻と終えた時刻を覚えていないので、きりのいい数字で埋めることになります。</p>
+<p>請求や申告の元になる記録、あとで「この作業に何時間かかるか」を見積もるための記録なら、ここが正確なほうが助かります。かといって、作業の合間にエクセルを開くのは現実的ではありません。</p>
+
+<h3>現場では時刻だけ、計算は月末に</h3>
+<p>やることを 2 つに分けます。</p>
+<ul><li>現場: 始めるときと終えるときに、時刻とひとことを残す(数秒)</li><li>月末など: たまった記録をエクセルに移し、終了から開始を引いて時間を出す(10 分ほど)</li></ul>
+<p>ひとことは「草刈り 開始」「草刈り 終了」のように、作業の名前と開始・終了をそろえて書きます。言葉をそろえておくと、あとでエクセルの絞り込みが使えます。</p>
+
+<h3>時刻の残し方 3 つ</h3>
+<table class="cmp">
+<tr><th>紙の野帳・<br>手帳</th><td>電池がいらず、汚れた手でも書ける。エクセルに移すときは全部打ち直しになる。</td></tr>
+<tr><th>エクセルや<br>表計算に直接</th><td>移す手間がない。スマホの小さな画面で表のセルに時刻を打つのは、立ったままでは難しい。</td></tr>
+<tr><th>時刻を記録<br>するアプリ</th><td>ボタンを押した時刻が残り、あとで表のファイル(CSV)に書き出せる。開始と終了の対応は自分でメモにそろえて書く必要がある。</td></tr>
+</table>
+
+<div class="try">
+  <p>このページを書いている「時間記録アプリ」は、メモ欄にひとこと書いてボタンを押すと、その時刻とメモが残るアプリです。記録は月ごとに CSV で書き出せます。ストップウォッチのように時間を自動で計る機能はなく、残るのは押した時刻だけです。</p>
+  <div class="two"><figure><img src="../img/lp_home.jpg" alt="時間記録アプリの記録画面。メモ欄と記録ボタン" width="640" height="794"><figcaption>メモを書いて、丸いボタンを押す</figcaption></figure><figure><img src="../img/lp_list.jpg" alt="時間記録アプリの一覧画面。時刻とメモが並ぶ" width="640" height="794"><figcaption>押した時刻とメモが一覧に並ぶ</figcaption></figure></div>
+  <div class="stores"><a href="https://apps.apple.com/jp/app/id1441181957" onclick="gtag('event','appInstall',{'event_category':'ios','event_label':'read_worktime_jp_mid','value':1})"><img src="../img/download_appstore.png" alt="App Store で見る" width="500" height="150"></a><a href="https://play.google.com/store/apps/details?id=com.kuwagata.timestamp&hl=ja&referrer=utm_source%3Dsite_read%26utm_medium%3Dreferral%26utm_campaign%3Dworktime" onclick="gtag('event','appInstall',{'event_category':'android','event_label':'read_worktime_jp_mid','value':1})"><img src="../img/google-play-badge.png" alt="Google Play で見る" width="500" height="150"></a></div>
+</div>
+
+<h3>エクセルで作業ごとの時間を出す手順</h3>
+<p>書き出した CSV は、1 行が 1 回の記録で、左が日時、右がメモの 2 列です。見出しの行はありません。</p>
+<div class="sample">2026/02/05 08:12,"草刈り 開始"
+2026/02/05 10:40,"草刈り 終了"
+2026/02/05 13:05,"整備 開始"
+2026/02/05 15:20,"整備 終了"</div>
+<ol class="steps">
+<li>CSV をエクセルで開く。A 列に日時、B 列にメモが入る。A 列が右寄せで表示されていれば、日時として読めている。文字化けするときは<a href="../q_and_a.html">よくある質問</a>の方法を試す</li>
+<li>C 列に、終了の行で「終了 − 開始」を計算する。上の例なら C2 に <code>=A2-A1</code>、C4 に <code>=A4-A3</code></li>
+<li>C 列の表示形式を「ユーザー定義」の <code>[h]:mm</code> にする。2:28、2:15 のように時間と分で表示される</li>
+<li>B 列を「草刈り」で絞り込み、D1 など C 列以外の空いたセルに <code>=SUBTOTAL(9,C:C)</code> と入れる(C 列の中に置くと、自分自身を足してしまう)。絞り込みで見えている行だけの合計、つまりその月に草刈りにかけた時間が出る(このセルの表示形式も <code>[h]:mm</code> に)</li>
+</ol>
+<p>日をまたぐ作業(22:30 に始めて翌日 1:15 に終えた、など)も、日付ごと引き算するのでそのまま 2:45 と出ます。</p>
+<p>気をつけるのは、終了を押し忘れた日です。「草刈り 開始」の次の行が別の作業の開始になっていると、引き算は関係のない 2 つの時刻の差を出してしまいます。計算の前に B 列を上から見て、開始と終了が交互に並んでいるかを確かめ、欠けている所は行を足して時刻を入れるか、その組を計算から外してください。CSV の細かい形式は<a href="../csv_format.html">こちらのページ</a>にまとめています(Android 版で確かめた形式です)。</p>
+
+<h3>続けるための小さな工夫</h3>
+<ul><li>メモの言葉は 5 つくらいまでに決めておく(作業の種類を増やしすぎない)</li><li>終了を押し忘れたら、気づいたときに「草刈り 終了 11 時ごろ」と正直に残す</li><li>休憩は記録しないと決めるか、「休憩 開始」「休憩 終了」も残すか、どちらかに統一する</li><li>iPhone なら「ショートカット」で、決めたメモを 1 回のタップで記録する設定もできる(<a href="../tips/memo_record.html">設定のしかた</a>)</li></ul>
+
+<div class="who">
+<h3>このページを書いている人</h3>
+<p>「時間記録アプリ(TimeStamp)」を個人で開発しています。2018 年に iPhone 版を公開し、いまは Android 版もあります。</p>
+<p>この記事は、利用者の方から寄せられたレビューで多かった使い方をもとに書きました。</p>
+</div>
+
+<div class="rel">
+<h3>あわせて読む</h3>
+<ul><li><a href="../csv_format.html">CSV 出力の形式と読み方</a></li><li><a href="../csv_to_ai.html">書き出した記録を AI に渡して振り返る</a></li><li><a href="./tonpuku_time.html">薬を飲んだ時間の記録のしかた</a></li></ul>
+</div>
+</main>
+<section class="end">
+  <div class="in">
+    <div class="stores"><a href="https://apps.apple.com/jp/app/id1441181957" onclick="gtag('event','appInstall',{'event_category':'ios','event_label':'read_worktime_jp_bottom','value':1})"><img src="../img/download_appstore.png" alt="App Store で見る" width="500" height="150"></a><a href="https://play.google.com/store/apps/details?id=com.kuwagata.timestamp&hl=ja&referrer=utm_source%3Dsite_read%26utm_medium%3Dreferral%26utm_campaign%3Dworktime" onclick="gtag('event','appInstall',{'event_category':'android','event_label':'read_worktime_jp_bottom','value':1})"><img src="../img/google-play-badge.png" alt="Google Play で見る" width="500" height="150"></a></div>
+  </div>
+</section>
+<footer><a href="../download.html">時間記録アプリのトップ</a> ・ <a href="../q_and_a.html">よくある質問</a><br>Copyright © since 2020 timestamp application All rights reserved.</footer>
+<div class="bar"><div class="stores"><a href="https://apps.apple.com/jp/app/id1441181957" onclick="gtag('event','appInstall',{'event_category':'ios','event_label':'read_worktime_jp_bar','value':1})"><img src="../img/download_appstore.png" alt="App Store で見る" width="500" height="150"></a><a href="https://play.google.com/store/apps/details?id=com.kuwagata.timestamp&hl=ja&referrer=utm_source%3Dsite_read%26utm_medium%3Dreferral%26utm_campaign%3Dworktime" onclick="gtag('event','appInstall',{'event_category':'android','event_label':'read_worktime_jp_bar','value':1})"><img src="../img/google-play-badge.png" alt="Google Play で見る" width="500" height="150"></a></div></div>
+<script>
+(function(){var bar=document.querySelector('.bar'),a=document.querySelector('.try'),z=document.querySelector('.end');
+if(!bar||!('IntersectionObserver' in window))return;var s={seen:false,a:false,z:false};
+function u(){bar.classList.toggle('on',s.seen&&!s.a&&!s.z)}
+new IntersectionObserver(function(e){s.a=e[0].isIntersecting;if(s.a)s.seen=true;u()}).observe(a);
+new IntersectionObserver(function(e){s.z=e[0].isIntersecting;u()}).observe(z);})();
+</script>
+</body>
+</html>
